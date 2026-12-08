@@ -1,0 +1,33 @@
+# Private device diagnostics
+bugreport-guamp.zip
+
+# Third-party binaries
+Magisk-*.apk
+
+# Private backups
+backups/
+build-backups/
+
+# Local builds and generated output
+build/
+out/
+
+# Stock firmware and extracted images
+firmware/
+
+# Experimental release artefacts pending review
+releases/
+
+# Kernel safety snapshots
+*.pre-*
+
+# Editor and temporary files
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Unreviewed source trees and build snapshots
+busybox/
+patches/
+source/
